@@ -2,8 +2,6 @@
 
 A lightweight, offline Python GUI application for designing and laying out **1.75-inch round buttons** (built to official **Tecre Model 175** specifications) onto **8.5" × 11" US Letter** PDF sheets for standard home or office printers.
 
-No subscriptions, browser tools, or paid layout software required.
-
 ---
 
 ## Features
@@ -38,36 +36,16 @@ No subscriptions, browser tools, or paid layout software required.
 * **ReportLab** (`reportlab`)
 * **Pillow** (`Pillow`)
 
-### Installation
-
-#### Arch Linux / CachyOS (`pacman`)
-```bash
-sudo pacman -S python-reportlab python-pillow tk
-```
-
-#### Virtual Environment (`pip` — Linux / macOS / Windows)
-```bash
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-pip install reportlab pillow
-```
-
----
-
 ## Usage
 
-1. **Launch the application:**
-   ```bash
-   python button_sheet_gui.py
-   ```
-2. **Prepare Artwork in Inkscape (Optional):**
+1. **Prepare Artwork in Inkscape (Optional):**
    * Click **Export Inkscape Template (`.svg`)** to generate a ready-to-use master template.
    * Place your artwork on the `Button Artwork` layer, clip it to the `2.088"` base circle (`Object > Clip > Set Clip`), and optionally attach rim text to the `1.45"` text path (`Text > Put on Path`).
    * Hide any guide layers before exporting, select your finished `2.088"` button, and export via **File > Export (`Ctrl+Shift+E`)** as a **300 DPI PNG**.
-3. **Generate the Print Sheet:**
+2. **Generate the Print Sheet:**
    * Choose **Single Design** (select one image) or **Batch Folder** (select a directory of images).
    * Configure your cutting guide checkboxes and click **Generate Print Sheet**.
-4. **Print at Exact Scale:**
+3. **Print at Exact Scale:**
    * Open the generated PDF and print on standard 20–24 lb copy paper or thin presentation paper with scaling set to **Actual Size / 100%** (disable *Fit to Page*).
 
 ---
