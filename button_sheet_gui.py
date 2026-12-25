@@ -134,6 +134,9 @@ def get_image_list(input_path, fill_partial):
 
 def prepare_circular_png(input_path, temp_path):
     img = Image.open(input_path).convert("RGBA")
+    bbox = img.getbbox()
+    if bbox:
+        img = img.crop(bbox)
     size = min(img.size)
 
     left = (img.width - size) // 2
@@ -258,8 +261,7 @@ class ButtonSheetApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Tecre 175 Button Sheet Generator")
-        self.root.geometry("585x515")
-        self.root.resizable(False, False)
+        self.root.minsize(585,560)
 
         self.is_dark = False
         self.text_ring_mode_var = tk.StringVar(value="invisible")
@@ -690,13 +692,24 @@ class ButtonSheetApp:
             self.fill_chk.config(state="normal")
         else:
             self.fill_chk.config(state="disabled")
-
     def browse_input(self):
         if self.mode_var.get() == "single":
             path = filedialog.askopenfilename(
                 title="Select Button Artwork",
-                filetypes=[("Image Files", "*.png *.jpg *.jpeg *.webp"), ("All Files", "*.*")]
+                filetypes=[
+                    ("Image Files", "*.png"),
+                    ("Image Files", "*.PNG"),
+                    ("Image Files", "*.jpg"),
+                    ("Image Files", "*.JPG"),
+                    ("Image Files", "*.jpeg"),
+                    ("Image Files", "*.JPEG"),
+                    ("Image Files", "*.webp"),
+                    ("Image Files", "*.WEBP"),
+                    ("All Files", "*")
+                ]
             )
+
+
         else:
             path = filedialog.askdirectory(title="Select Artwork Folder")
 
