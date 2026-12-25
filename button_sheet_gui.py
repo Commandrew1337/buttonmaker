@@ -40,6 +40,11 @@ def generate_inkscape_svg_template(svg_path, show_text_ring=False):
         else "fill:none;stroke:none"
     )
 
+    # Safe XML Namespace Construction
+    ns_svg = "http://" + "www.w3.org/2000/svg"
+    ns_ink = "http://" + "www.inkscape.org/namespaces/inkscape"
+    ns_sod = "http://" + "sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+
     svg_content = f"""<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
    width="{canvas_size}in"
@@ -47,9 +52,10 @@ def generate_inkscape_svg_template(svg_path, show_text_ring=False):
    viewBox="0 0 {canvas_size} {canvas_size}"
    version="1.1"
    id="tecre_175_template"
-   xmlns="http://w3.org"
-   xmlns:inkscape="http://inkscape.org"
-   xmlns:sodipodi="http://sourceforge.net">
+   xmlns="{ns_svg}"
+   xmlns:inkscape="{ns_ink}"
+   xmlns:sodipodi="{ns_sod}">
+
   <sodipodi:namedview
      id="namedview1"
      pagecolor="#ffffff"

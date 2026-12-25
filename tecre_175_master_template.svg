@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="2.5in"
+   height="2.5in"
+   viewBox="0 0 2.5 2.5"
+   version="1.1"
+   id="tecre_175_template"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:document-units="in"
+     showgrid="false" />
+  <g
+     inkscape:label="Button Artwork"
+     inkscape:groupmode="layer"
+     id="layer_artwork">
+    <circle
+       style="fill:#f0f4f8;stroke:none"
+       id="clip_circle_2_088in"
+       cx="1.25"
+       cy="1.25"
+       r="1.044" />
+  </g>
+  <g
+     inkscape:label="Curved Text Path (Hide Before Export)"
+     inkscape:groupmode="layer"
+     id="layer_text_path">
+    <circle
+       style="fill:none;stroke:#999999;stroke-width:0.008;stroke-dasharray:0.025,0.02"
+       id="curved_text_path_1_45in"
+       cx="1.25"
+       cy="1.25"
+       r="0.725" />
+  </g>
+  <g
+     inkscape:label="Guides (Hide Before Export)"
+     inkscape:groupmode="layer"
+     id="layer_guides"
+     sodipodi:insensitive="true">
+    <circle
+       style="fill:none;stroke:#ff0000;stroke-width:0.01"
+       id="guide_cut_2_088in"
+       cx="1.25"
+       cy="1.25"
+       r="1.044" />
+    <circle
+       style="fill:none;stroke:#0066ff;stroke-width:0.01;stroke-dasharray:0.03,0.02"
+       id="guide_safe_1_593in"
+       cx="1.25"
+       cy="1.25"
+       r="0.7965" />
+  </g>
+</svg>
