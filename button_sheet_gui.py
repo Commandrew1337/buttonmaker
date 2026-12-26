@@ -629,7 +629,6 @@ class ButtonSheetApp:
         txt.bind("<Button-4>", _on_mousewheel)
         txt.bind("<Button-5>", _on_mousewheel)
 
-        # Chunk 5 Fix: Add Template Ring & Base Circle Reference to Instructions
         instructions = (
             'TECRE 175 (1.75" BUTTON) INKSCAPE WORKFLOW\n'
             "==================================================\n\n"
